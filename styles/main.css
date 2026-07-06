@@ -1,0 +1,76 @@
+@font-face {
+    font-family: MontserratAlternates-Light;
+    src: url(../assets/fonts/MontserratAlternates-Light.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../assets/pictures/9148959.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: MontserratAlternates-Light;
+
+    form {
+        .calculator_container {
+            border: 3px solid #FEB602;
+            border-radius: 8px;
+            width: 290px;
+            margin: auto;
+            background-color: #031232;
+
+            .screen_container {
+                border: 3px solid #FEB602;
+                border-radius: 8px;
+
+                height: 40px;
+                width: 92%;
+
+                margin: auto;
+                padding-left: 20px;
+
+                background-color: #031232;
+                color: #FEB602;
+            }
+
+            .calc_btns_container {
+                margin: 15px;
+
+                .row_items {
+                    
+                    .case {
+                        height: 50px;
+                        width: 50px;
+                        margin:5px;
+                        border-radius: 8px;
+                        background-color: #031232;
+                        color:#FEB602;
+                        border: 1px solid #FEB602;
+                        cursor: pointer;
+
+                    }
+
+                    .ope,
+                    .symb {
+                        background-color: #970D84;
+                        color: #01061C;
+                        border: 0;
+                    }
+
+                    .operator {
+                        background-color: #FEB602;
+                        color: #01061C;
+                    }
+                }
+            }
+        }
+    }    
+}
